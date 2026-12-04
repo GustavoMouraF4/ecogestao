@@ -1,0 +1,564 @@
+{
+  "_nota": "Base sintética do EcoGestão. As coordenadas são as mesmas usadas na simulação que gerou o Quadro 7 do artigo — o MVP deve reproduzir 34,9 km na condição otimizada. Não altere lat/lon. O campo 'ordem_agendamento' (1..40) é a ordem em que os agendamentos foram gerados na simulação (docs/simulacao_roteirizacao.py); os 'id' deste arquivo foram numerados na ordem da rota otimizada e não servem como ordem de agendamento. Ver README, seção Divergências.",
+  "municipio": "São Leopoldo/RS",
+  "deposito": {
+    "nome": "Coop. Recicla Sinos",
+    "lat": -29.7689,
+    "lon": -51.1503
+  },
+  "veiculos": [
+    {
+      "id": 1,
+      "placa": "IRU-4C12",
+      "capacidade_kg": 1200
+    },
+    {
+      "id": 2,
+      "placa": "IRU-7H38",
+      "capacidade_kg": 1200
+    }
+  ],
+  "parametros_roteirizacao": {
+    "formula_distancia": "haversine",
+    "fator_circuidade": 1.3,
+    "particao": "k-means geografico, k = numero de veiculos",
+    "semente": 20260101,
+    "sequenciamento": "vizinho mais proximo + refinamento 2-opt"
+  },
+  "resultados_esperados_km": {
+    "ordem_agendamento": 79.1,
+    "varredura": 60.7,
+    "otimizada": 34.9,
+    "reducao_vs_agendamento_pct": 55.8,
+    "reducao_vs_varredura_pct": 42.5
+  },
+  "pontos_coleta": [
+    {
+      "id": 1,
+      "ordem_agendamento": 21,
+      "endereco": "Rua Felipe Camarão, 538",
+      "bairro": "Scharlau",
+      "lat": -29.778466,
+      "lon": -51.16493,
+      "materiais": [
+        "METAL",
+        "PAPEL",
+        "VIDRO"
+      ],
+      "peso_estimado_kg": 8.4
+    },
+    {
+      "id": 2,
+      "ordem_agendamento": 3,
+      "endereco": "Rua Boa Vista, 1117",
+      "bairro": "Scharlau",
+      "lat": -29.779486,
+      "lon": -51.17309,
+      "materiais": [
+        "VIDRO"
+      ],
+      "peso_estimado_kg": 18.3
+    },
+    {
+      "id": 3,
+      "ordem_agendamento": 36,
+      "endereco": "Rua Felipe Camarão, 893",
+      "bairro": "Scharlau",
+      "lat": -29.784437,
+      "lon": -51.177578,
+      "materiais": [
+        "METAL"
+      ],
+      "peso_estimado_kg": 19.0
+    },
+    {
+      "id": 4,
+      "ordem_agendamento": 24,
+      "endereco": "Rua Felipe Camarão, 341",
+      "bairro": "Scharlau",
+      "lat": -29.785607,
+      "lon": -51.179188,
+      "materiais": [
+        "VIDRO",
+        "PLASTICO"
+      ],
+      "peso_estimado_kg": 14.3
+    },
+    {
+      "id": 5,
+      "ordem_agendamento": 33,
+      "endereco": "Rua Nicolau Becker, 1417",
+      "bairro": "Scharlau",
+      "lat": -29.790752,
+      "lon": -51.178531,
+      "materiais": [
+        "VIDRO",
+        "PAPEL"
+      ],
+      "peso_estimado_kg": 19.9
+    },
+    {
+      "id": 6,
+      "ordem_agendamento": 39,
+      "endereco": "Rua Padre Orlando, 1172",
+      "bairro": "Scharlau",
+      "lat": -29.79477,
+      "lon": -51.180995,
+      "materiais": [
+        "VIDRO",
+        "PLASTICO",
+        "PAPEL"
+      ],
+      "peso_estimado_kg": 6.1
+    },
+    {
+      "id": 7,
+      "ordem_agendamento": 6,
+      "endereco": "Rua Scharlau, 976",
+      "bairro": "Scharlau",
+      "lat": -29.795418,
+      "lon": -51.178984,
+      "materiais": [
+        "VIDRO",
+        "METAL"
+      ],
+      "peso_estimado_kg": 15.3
+    },
+    {
+      "id": 8,
+      "ordem_agendamento": 9,
+      "endereco": "Rua Padre Orlando, 294",
+      "bairro": "Scharlau",
+      "lat": -29.793616,
+      "lon": -51.169365,
+      "materiais": [
+        "METAL",
+        "PAPEL"
+      ],
+      "peso_estimado_kg": 9.9
+    },
+    {
+      "id": 9,
+      "ordem_agendamento": 30,
+      "endereco": "Rua Felipe Camarão, 1060",
+      "bairro": "Scharlau",
+      "lat": -29.800343,
+      "lon": -51.161463,
+      "materiais": [
+        "METAL",
+        "VIDRO"
+      ],
+      "peso_estimado_kg": 17.9
+    },
+    {
+      "id": 10,
+      "ordem_agendamento": 15,
+      "endereco": "Rua Scharlau, 380",
+      "bairro": "Scharlau",
+      "lat": -29.794128,
+      "lon": -51.1599,
+      "materiais": [
+        "PAPEL"
+      ],
+      "peso_estimado_kg": 14.5
+    },
+    {
+      "id": 11,
+      "ordem_agendamento": 27,
+      "endereco": "Rua Felipe Camarão, 664",
+      "bairro": "Scharlau",
+      "lat": -29.792727,
+      "lon": -51.164427,
+      "materiais": [
+        "PAPEL",
+        "PLASTICO",
+        "METAL"
+      ],
+      "peso_estimado_kg": 17.1
+    },
+    {
+      "id": 12,
+      "ordem_agendamento": 12,
+      "endereco": "Rua Felipe Camarão, 143",
+      "bairro": "Scharlau",
+      "lat": -29.785452,
+      "lon": -51.166851,
+      "materiais": [
+        "VIDRO",
+        "PAPEL",
+        "PLASTICO"
+      ],
+      "peso_estimado_kg": 17.5
+    },
+    {
+      "id": 13,
+      "ordem_agendamento": 18,
+      "endereco": "Rua Felipe Camarão, 754",
+      "bairro": "Scharlau",
+      "lat": -29.785072,
+      "lon": -51.164018,
+      "materiais": [
+        "VIDRO",
+        "METAL",
+        "PLASTICO"
+      ],
+      "peso_estimado_kg": 22.9
+    },
+    {
+      "id": 14,
+      "ordem_agendamento": 1,
+      "endereco": "Rua Tiradentes, 866",
+      "bairro": "Centro",
+      "lat": -29.769506,
+      "lon": -51.151243,
+      "materiais": [
+        "PAPEL",
+        "METAL",
+        "VIDRO"
+      ],
+      "peso_estimado_kg": 8.2
+    },
+    {
+      "id": 15,
+      "ordem_agendamento": 25,
+      "endereco": "Rua Lindolfo Collor, 386",
+      "bairro": "Centro",
+      "lat": -29.766371,
+      "lon": -51.154533,
+      "materiais": [
+        "PLASTICO"
+      ],
+      "peso_estimado_kg": 23.8
+    },
+    {
+      "id": 16,
+      "ordem_agendamento": 31,
+      "endereco": "Rua Marechal Floriano, 509",
+      "bairro": "Centro",
+      "lat": -29.762649,
+      "lon": -51.150433,
+      "materiais": [
+        "PLASTICO",
+        "PAPEL",
+        "METAL"
+      ],
+      "peso_estimado_kg": 21.2
+    },
+    {
+      "id": 17,
+      "ordem_agendamento": 16,
+      "endereco": "Rua São Joaquim, 1419",
+      "bairro": "Centro",
+      "lat": -29.755873,
+      "lon": -51.148089,
+      "materiais": [
+        "VIDRO"
+      ],
+      "peso_estimado_kg": 7.3
+    },
+    {
+      "id": 18,
+      "ordem_agendamento": 4,
+      "endereco": "Rua Independência, 721",
+      "bairro": "Centro",
+      "lat": -29.752505,
+      "lon": -51.153649,
+      "materiais": [
+        "PAPEL",
+        "VIDRO"
+      ],
+      "peso_estimado_kg": 9.9
+    },
+    {
+      "id": 19,
+      "ordem_agendamento": 29,
+      "endereco": "Rua Pastor Hasenack, 789",
+      "bairro": "Campina",
+      "lat": -29.746056,
+      "lon": -51.162604,
+      "materiais": [
+        "VIDRO",
+        "PLASTICO",
+        "METAL"
+      ],
+      "peso_estimado_kg": 15.6
+    },
+    {
+      "id": 20,
+      "ordem_agendamento": 38,
+      "endereco": "Rua Anita Garibaldi, 846",
+      "bairro": "Campina",
+      "lat": -29.740178,
+      "lon": -51.170304,
+      "materiais": [
+        "PAPEL",
+        "PLASTICO"
+      ],
+      "peso_estimado_kg": 19.9
+    },
+    {
+      "id": 21,
+      "ordem_agendamento": 32,
+      "endereco": "Av. Mauá, 1368",
+      "bairro": "Campina",
+      "lat": -29.734996,
+      "lon": -51.170277,
+      "materiais": [
+        "VIDRO",
+        "METAL"
+      ],
+      "peso_estimado_kg": 19.0
+    },
+    {
+      "id": 22,
+      "ordem_agendamento": 5,
+      "endereco": "Av. Mauá, 1410",
+      "bairro": "Campina",
+      "lat": -29.734876,
+      "lon": -51.172158,
+      "materiais": [
+        "VIDRO"
+      ],
+      "peso_estimado_kg": 18.8
+    },
+    {
+      "id": 23,
+      "ordem_agendamento": 11,
+      "endereco": "Rua Pastor Hasenack, 892",
+      "bairro": "Campina",
+      "lat": -29.730672,
+      "lon": -51.171514,
+      "materiais": [
+        "VIDRO",
+        "PLASTICO",
+        "PAPEL"
+      ],
+      "peso_estimado_kg": 23.3
+    },
+    {
+      "id": 24,
+      "ordem_agendamento": 8,
+      "endereco": "Rua Gaspar Martins, 1432",
+      "bairro": "Campina",
+      "lat": -29.726867,
+      "lon": -51.167336,
+      "materiais": [
+        "PAPEL",
+        "VIDRO"
+      ],
+      "peso_estimado_kg": 21.7
+    },
+    {
+      "id": 25,
+      "ordem_agendamento": 14,
+      "endereco": "Rua Gaspar Martins, 868",
+      "bairro": "Campina",
+      "lat": -29.725853,
+      "lon": -51.164244,
+      "materiais": [
+        "PLASTICO",
+        "METAL",
+        "VIDRO"
+      ],
+      "peso_estimado_kg": 23.4
+    },
+    {
+      "id": 26,
+      "ordem_agendamento": 35,
+      "endereco": "Rua Anita Garibaldi, 1419",
+      "bairro": "Campina",
+      "lat": -29.729192,
+      "lon": -51.160515,
+      "materiais": [
+        "VIDRO",
+        "PLASTICO"
+      ],
+      "peso_estimado_kg": 16.9
+    },
+    {
+      "id": 27,
+      "ordem_agendamento": 20,
+      "endereco": "Av. Mauá, 737",
+      "bairro": "Campina",
+      "lat": -29.726809,
+      "lon": -51.158032,
+      "materiais": [
+        "PLASTICO",
+        "METAL",
+        "VIDRO"
+      ],
+      "peso_estimado_kg": 6.1
+    },
+    {
+      "id": 28,
+      "ordem_agendamento": 23,
+      "endereco": "Rua Anita Garibaldi, 1397",
+      "bairro": "Campina",
+      "lat": -29.72532,
+      "lon": -51.14866,
+      "materiais": [
+        "VIDRO",
+        "PAPEL"
+      ],
+      "peso_estimado_kg": 9.1
+    },
+    {
+      "id": 29,
+      "ordem_agendamento": 26,
+      "endereco": "Rua Anita Garibaldi, 503",
+      "bairro": "Campina",
+      "lat": -29.745947,
+      "lon": -51.154859,
+      "materiais": [
+        "METAL",
+        "VIDRO"
+      ],
+      "peso_estimado_kg": 13.3
+    },
+    {
+      "id": 30,
+      "ordem_agendamento": 2,
+      "endereco": "Rua Engenheiro Schmitt, 1057",
+      "bairro": "Campina",
+      "lat": -29.748031,
+      "lon": -51.150155,
+      "materiais": [
+        "METAL",
+        "PAPEL"
+      ],
+      "peso_estimado_kg": 15.6
+    },
+    {
+      "id": 31,
+      "ordem_agendamento": 17,
+      "endereco": "Rua Anita Garibaldi, 372",
+      "bairro": "Campina",
+      "lat": -29.746768,
+      "lon": -51.148606,
+      "materiais": [
+        "VIDRO"
+      ],
+      "peso_estimado_kg": 15.2
+    },
+    {
+      "id": 32,
+      "ordem_agendamento": 28,
+      "endereco": "Rua Marechal Floriano, 1177",
+      "bairro": "Centro",
+      "lat": -29.752225,
+      "lon": -51.146903,
+      "materiais": [
+        "PLASTICO",
+        "METAL",
+        "VIDRO"
+      ],
+      "peso_estimado_kg": 15.6
+    },
+    {
+      "id": 33,
+      "ordem_agendamento": 19,
+      "endereco": "Rua Independência, 245",
+      "bairro": "Centro",
+      "lat": -29.754239,
+      "lon": -51.148582,
+      "materiais": [
+        "PLASTICO",
+        "VIDRO"
+      ],
+      "peso_estimado_kg": 20.5
+    },
+    {
+      "id": 34,
+      "ordem_agendamento": 40,
+      "endereco": "Rua Independência, 883",
+      "bairro": "Centro",
+      "lat": -29.755343,
+      "lon": -51.145759,
+      "materiais": [
+        "PAPEL"
+      ],
+      "peso_estimado_kg": 11.4
+    },
+    {
+      "id": 35,
+      "ordem_agendamento": 10,
+      "endereco": "Rua Bento Gonçalves, 846",
+      "bairro": "Centro",
+      "lat": -29.75552,
+      "lon": -51.144283,
+      "materiais": [
+        "PLASTICO",
+        "PAPEL"
+      ],
+      "peso_estimado_kg": 20.2
+    },
+    {
+      "id": 36,
+      "ordem_agendamento": 22,
+      "endereco": "Rua São Joaquim, 297",
+      "bairro": "Centro",
+      "lat": -29.760519,
+      "lon": -51.141218,
+      "materiais": [
+        "METAL",
+        "PLASTICO"
+      ],
+      "peso_estimado_kg": 22.2
+    },
+    {
+      "id": 37,
+      "ordem_agendamento": 34,
+      "endereco": "Av. Imperatriz Leopoldina, 542",
+      "bairro": "Centro",
+      "lat": -29.760254,
+      "lon": -51.140369,
+      "materiais": [
+        "METAL",
+        "VIDRO",
+        "PAPEL"
+      ],
+      "peso_estimado_kg": 9.7
+    },
+    {
+      "id": 38,
+      "ordem_agendamento": 13,
+      "endereco": "Rua Tiradentes, 1311",
+      "bairro": "Centro",
+      "lat": -29.762926,
+      "lon": -51.137722,
+      "materiais": [
+        "METAL",
+        "PAPEL",
+        "PLASTICO"
+      ],
+      "peso_estimado_kg": 22.0
+    },
+    {
+      "id": 39,
+      "ordem_agendamento": 7,
+      "endereco": "Rua Marechal Floriano, 1101",
+      "bairro": "Centro",
+      "lat": -29.765104,
+      "lon": -51.140738,
+      "materiais": [
+        "PLASTICO",
+        "PAPEL",
+        "VIDRO"
+      ],
+      "peso_estimado_kg": 6.3
+    },
+    {
+      "id": 40,
+      "ordem_agendamento": 37,
+      "endereco": "Av. Imperatriz Leopoldina, 1371",
+      "bairro": "Centro",
+      "lat": -29.768339,
+      "lon": -51.147443,
+      "materiais": [
+        "METAL",
+        "PAPEL"
+      ],
+      "peso_estimado_kg": 19.2
+    }
+  ]
+}

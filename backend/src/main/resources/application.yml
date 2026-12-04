@@ -1,0 +1,39 @@
+spring:
+  application:
+    name: ecogestao
+  datasource:
+    url: ${ECOGESTAO_DB_URL:jdbc:postgresql://localhost:5433/ecogestao}
+    username: ecogestao
+    password: ecogestao
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: none
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  flyway:
+    enabled: true
+  cache:
+    type: simple
+  jackson:
+    time-zone: America/Sao_Paulo
+
+server:
+  port: ${ECOGESTAO_PORTA:8081}   # 8081: evita conflito com servidores locais na 8080
+
+ecogestao:
+  fuso: America/Sao_Paulo
+  jwt:
+    # segredo de desenvolvimento (HS256, >= 32 bytes). Em qualquer ambiente real, sobrescrever por variável.
+    segredo: ${ECOGESTAO_JWT_SEGREDO:ecogestao-mvp-segredo-de-desenvolvimento-2026}
+    validade-horas: 12
+  indicadores:
+    # Parâmetro de custo operacional usado no indicador "custo por tonelada" (R$ por km rodado).
+    # Valor de referência do protótipo, não medido. Ver README.
+    custo-km-reais: 6.50
+
+logging:
+  level:
+    br.unisinos.ecogestao: INFO

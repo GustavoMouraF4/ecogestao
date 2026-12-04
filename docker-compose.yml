@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgis/postgis:16-3.4
+    container_name: ecogestao-db
+    environment:
+      POSTGRES_DB: ecogestao
+      POSTGRES_USER: ecogestao
+      POSTGRES_PASSWORD: ecogestao
+    ports:
+      - "5433:5432"   # 5433 no host: evita conflito com um PostgreSQL local na 5432
+    volumes:
+      - ecogestao-dados:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ecogestao -d ecogestao"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  ecogestao-dados:
